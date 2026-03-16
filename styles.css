@@ -1,0 +1,170 @@
+/* fraunces-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/fraunces-v38-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* fraunces-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/assets/fonts/fraunces-v38-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/montserrat-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/assets/fonts/montserrat-v31-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/assets/fonts/montserrat-v31-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root{
+  --black: hsl(212, 21%, 14%);
+  --grey: hsl(228, 12%, 48%);
+  --cream: hsl(30, 38%, 92%);
+  --white: hsl(0, 0%, 100%); 
+  --green-500: hsl(158, 36%, 37%);
+  --green-700: hsl(158, 42%, 18%);
+}
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+   
+}
+
+h1{
+  color: var(--black);
+  font-family: 'Fraunces', 'Times New Roman', Times, serif;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+body{
+  background-color: var(--cream);
+  font-size: 0.875rem;
+  font-family: 'Montserrat', Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 500;
+  color: var(--grey);
+  margin: 1rem;
+  display: grid;
+  place-content: center; /*it's a shorthand for the porperties of align-content and justify-content*/
+  min-height: 100vh;
+}
+
+img, picture, svg{
+  display: block;
+  max-width: 100%;
+}
+
+
+
+.product-card{
+  background-color: var(--white);
+  display: grid;
+  max-width: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.product-details{
+  padding: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.title{
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  }
+
+.product-price{
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.discounted-price{
+  color: var(--green-500);
+  font-weight: 700;
+  font-size: 1.8rem;
+  font-family: 'Fraunces'
+}
+
+.original-price{
+  text-decoration: line-through;
+}
+
+button{
+  text-align: center;
+  border-radius: .5rem;
+  border: none;
+  display: inline-flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  padding: 1em 1.5em;
+  height: 50px;
+ }
+
+.btn{
+  background-color: var(--green-500);
+  color: var(--white);
+  font-family: 'Montserrat', Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--green-700);
+
+}
+
+
+@media (min-width: 600px){
+  .product-card{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .product-details{
+    padding: 2rem;
+    line-height: 1.5;
+  }
+}
+
+/*Footer*/
+.attribution { 
+  font-size: 0.688rem; 
+  text-align: center; 
+  margin: 1.125rem;
+}
+
+.attribution a { 
+  color: hsl(228, 45%, 44%); 
+}
